@@ -1,0 +1,1958 @@
+{
+ "version": 1,
+ "fecha": "2026-11-30",
+ "perfiles": {
+  "completo": {
+   "es": {
+    "rasgos": [
+     "clf_logit",
+     "bino",
+     "fdg",
+     "logppl",
+     "estilo"
+    ],
+    "media": [
+     -1.4773,
+     0.923697,
+     1.451769,
+     2.616947,
+     0.124245
+    ],
+    "desv": [
+     4.534914,
+     0.088484,
+     1.61425,
+     0.602747,
+     0.142844
+    ],
+    "pesos": [
+     2.5641,
+     -0.241348,
+     1.814714,
+     0.479274,
+     -0.016655
+    ],
+    "sesgo": 0.319681,
+    "umbral": 0.7716609390940183
+   },
+   "en": {
+    "rasgos": [
+     "clf_logit",
+     "bino",
+     "fdg",
+     "logppl",
+     "estilo"
+    ],
+    "media": [
+     -0.881243,
+     0.979327,
+     0.299848,
+     2.887409,
+     0.127067
+    ],
+    "desv": [
+     4.147519,
+     0.093709,
+     1.693535,
+     0.834809,
+     0.168908
+    ],
+    "pesos": [
+     2.341213,
+     -0.661353,
+     1.151415,
+     0.442817,
+     0.376005
+    ],
+    "sesgo": -0.233346,
+    "umbral": 0.506293853065943
+   }
+  },
+  "rapido": {
+   "es": {
+    "rasgos": [
+     "clf_logit",
+     "estilo"
+    ],
+    "media": [
+     -1.4773,
+     0.124245
+    ],
+    "desv": [
+     4.534914,
+     0.142844
+    ],
+    "pesos": [
+     2.638355,
+     0.478713
+    ],
+    "sesgo": 0.518956,
+    "umbral": 0.847574780515908
+   },
+   "en": {
+    "rasgos": [
+     "clf_logit",
+     "estilo"
+    ],
+    "media": [
+     -0.881243,
+     0.127067
+    ],
+    "desv": [
+     4.147519,
+     0.168908
+    ],
+    "pesos": [
+     2.894717,
+     0.21305
+    ],
+    "sesgo": 0.168567,
+    "umbral": 0.6216660008070591
+   }
+  },
+  "estilo": {
+   "es": {
+    "rasgos": [
+     "estilo",
+     "estilo_lexico"
+    ],
+    "media": [
+     0.124245,
+     0.149716
+    ],
+    "desv": [
+     0.142844,
+     0.275497
+    ],
+    "pesos": [
+     0.692217,
+     0.461948
+    ],
+    "sesgo": 0.049665,
+    "umbral": 0.7847624337794064
+   },
+   "en": {
+    "rasgos": [
+     "estilo",
+     "estilo_lexico"
+    ],
+    "media": [
+     0.127067,
+     0.136457
+    ],
+    "desv": [
+     0.168908,
+     0.281746
+    ],
+    "pesos": [
+     0.141098,
+     0.916058
+    ],
+    "sesgo": -0.023336,
+    "umbral": 0.7570323521435105
+   }
+  }
+ },
+ "metricas": {
+  "completo": {
+   "es": {
+    "n_humano": 222,
+    "n_ia": 195,
+    "auc": 0.961,
+    "tpr@fpr1%": 0.646,
+    "tpr@fpr5%": 0.831,
+    "umbral": 0.772,
+    "fpr_umbral": 0.032,
+    "tpr_umbral": 0.738,
+    "auc_por_motor": {
+     "clf_logit": 0.901,
+     "bino": 0.904,
+     "fdg": 0.89,
+     "logppl": 0.731,
+     "estilo": 0.687
+    },
+    "por_fuente": {
+     "autext-legal": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.162
+     },
+     "autext-legal-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.493
+     },
+     "autext-legal-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.525
+     },
+     "autext-legal-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.894
+     },
+     "autext-legal-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.866
+     },
+     "autext-legal-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.858
+     },
+     "autext-legal-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.9
+     },
+     "autext-news": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.18
+     },
+     "autext-news-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.147
+     },
+     "autext-news-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.696
+     },
+     "autext-news-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.742
+     },
+     "autext-news-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.959
+     },
+     "autext-news-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.986
+     },
+     "autext-news-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.989
+     },
+     "autext-reviews": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.039
+     },
+     "autext-reviews-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.217
+     },
+     "autext-reviews-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.815
+     },
+     "autext-reviews-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.927
+     },
+     "autext-reviews-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.951
+     },
+     "autext-reviews-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.973
+     },
+     "autext-reviews-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.994
+     },
+     "autext-tweets": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.205
+     },
+     "autext-tweets-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.667
+     },
+     "autext-tweets-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.51
+     },
+     "autext-tweets-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.735
+     },
+     "autext-tweets-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.543
+     },
+     "autext-tweets-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.638
+     },
+     "autext-tweets-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.473
+     },
+     "autext-wiki": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.091,
+      "prob_media": 0.271
+     },
+     "autext-wiki-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.665
+     },
+     "autext-wiki-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.857
+     },
+     "autext-wiki-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.857
+     },
+     "autext-wiki-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.991
+     },
+     "autext-wiki-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.973
+     },
+     "autext-wiki-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.938
+     },
+     "corto-autext-legal": {
+      "n": 7,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.146
+     },
+     "corto-autext-legal-ia": {
+      "n": 8,
+      "ia": 1,
+      "marcado": 0.5,
+      "prob_media": 0.625
+     },
+     "corto-autext-news": {
+      "n": 15,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.235
+     },
+     "corto-autext-news-ia": {
+      "n": 18,
+      "ia": 1,
+      "marcado": 0.722,
+      "prob_media": 0.829
+     },
+     "corto-autext-reviews": {
+      "n": 6,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.097
+     },
+     "corto-autext-reviews-ia": {
+      "n": 10,
+      "ia": 1,
+      "marcado": 0.7,
+      "prob_media": 0.794
+     },
+     "corto-autext-wiki": {
+      "n": 17,
+      "ia": 0,
+      "marcado": 0.235,
+      "prob_media": 0.458
+     },
+     "corto-autext-wiki-ia": {
+      "n": 9,
+      "ia": 1,
+      "marcado": 0.889,
+      "prob_media": 0.877
+     },
+     "corto-ia-moderna": {
+      "n": 40,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.982
+     },
+     "corto-wikipedia": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.045,
+      "prob_media": 0.123
+     },
+     "ia-moderna": {
+      "n": 20,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.996
+     },
+     "wikipedia": {
+      "n": 45,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.058
+     }
+    }
+   },
+   "en": {
+    "n_humano": 87,
+    "n_ia": 63,
+    "auc": 0.974,
+    "tpr@fpr1%": 0.921,
+    "tpr@fpr5%": 0.921,
+    "umbral": 0.506,
+    "fpr_umbral": 0.034,
+    "tpr_umbral": 0.921,
+    "auc_por_motor": {
+     "clf_logit": 0.961,
+     "bino": 0.807,
+     "fdg": 0.834,
+     "logppl": 0.657,
+     "estilo": 0.657
+    },
+    "por_fuente": {
+     "autext-legal": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.111,
+      "prob_media": 0.139
+     },
+     "autext-legal-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.353
+     },
+     "autext-legal-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.118
+     },
+     "autext-legal-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.104
+     },
+     "autext-legal-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.998
+     },
+     "autext-legal-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.855
+     },
+     "autext-legal-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.826
+     },
+     "autext-news": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.045
+     },
+     "autext-news-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.956
+     },
+     "autext-news-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.893
+     },
+     "autext-news-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.971
+     },
+     "autext-news-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.969
+     },
+     "autext-news-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.75
+     },
+     "autext-news-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.866
+     },
+     "autext-reviews": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.034
+     },
+     "autext-reviews-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.996
+     },
+     "autext-reviews-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.969
+     },
+     "autext-reviews-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.996
+     },
+     "autext-reviews-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.991
+     },
+     "autext-reviews-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.969
+     },
+     "autext-reviews-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.963
+     },
+     "autext-tweets": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.05
+     },
+     "autext-tweets-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.958
+     },
+     "autext-tweets-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.953
+     },
+     "autext-tweets-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.896
+     },
+     "autext-tweets-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.885
+     },
+     "autext-tweets-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.719
+     },
+     "autext-tweets-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.873
+     },
+     "autext-wiki": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.185
+     },
+     "autext-wiki-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.991
+     },
+     "autext-wiki-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.988
+     },
+     "autext-wiki-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.934
+     },
+     "autext-wiki-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.977
+     },
+     "autext-wiki-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.988
+     },
+     "autext-wiki-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.891
+     },
+     "corto-autext-legal": {
+      "n": 4,
+      "ia": 0,
+      "marcado": 0.25,
+      "prob_media": 0.408
+     },
+     "corto-autext-legal-ia": {
+      "n": 5,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.908
+     },
+     "corto-autext-news": {
+      "n": 5,
+      "ia": 0,
+      "marcado": 0.2,
+      "prob_media": 0.327
+     },
+     "corto-autext-news-ia": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.981
+     },
+     "corto-autext-reviews": {
+      "n": 2,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.327
+     },
+     "corto-autext-reviews-ia": {
+      "n": 5,
+      "ia": 1,
+      "marcado": 0.8,
+      "prob_media": 0.662
+     },
+     "corto-autext-wiki": {
+      "n": 4,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.239
+     },
+     "corto-autext-wiki-ia": {
+      "n": 4,
+      "ia": 1,
+      "marcado": 0.75,
+      "prob_media": 0.749
+     },
+     "corto-ia-moderna": {
+      "n": 12,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.948
+     },
+     "corto-wikipedia": {
+      "n": 7,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.107
+     },
+     "ia-moderna": {
+      "n": 6,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.977
+     },
+     "wikipedia": {
+      "n": 20,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.078
+     }
+    }
+   }
+  },
+  "rapido": {
+   "es": {
+    "n_humano": 222,
+    "n_ia": 195,
+    "auc": 0.902,
+    "tpr@fpr1%": 0.467,
+    "tpr@fpr5%": 0.61,
+    "umbral": 0.848,
+    "fpr_umbral": 0.032,
+    "tpr_umbral": 0.492,
+    "auc_por_motor": {
+     "clf_logit": 0.901,
+     "estilo": 0.687
+    },
+    "por_fuente": {
+     "autext-legal": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.272
+     },
+     "autext-legal-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.793
+     },
+     "autext-legal-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.513
+     },
+     "autext-legal-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.852
+     },
+     "autext-legal-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.454
+     },
+     "autext-legal-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.633
+     },
+     "autext-legal-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.785
+     },
+     "autext-news": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.268
+     },
+     "autext-news-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.413
+     },
+     "autext-news-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.671
+     },
+     "autext-news-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.611
+     },
+     "autext-news-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.721
+     },
+     "autext-news-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.561
+     },
+     "autext-news-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.837
+     },
+     "autext-reviews": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.096
+     },
+     "autext-reviews-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.595
+     },
+     "autext-reviews-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.542
+     },
+     "autext-reviews-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.632
+     },
+     "autext-reviews-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.353
+     },
+     "autext-reviews-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.491
+     },
+     "autext-reviews-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.947
+     },
+     "autext-tweets": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.221
+     },
+     "autext-tweets-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.186
+     },
+     "autext-tweets-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.183
+     },
+     "autext-tweets-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.227
+     },
+     "autext-tweets-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.202
+     },
+     "autext-tweets-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.108
+     },
+     "autext-tweets-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.349
+     },
+     "autext-wiki": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.045,
+      "prob_media": 0.325
+     },
+     "autext-wiki-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.854
+     },
+     "autext-wiki-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.736
+     },
+     "autext-wiki-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.866
+     },
+     "autext-wiki-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.772
+     },
+     "autext-wiki-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.617
+     },
+     "autext-wiki-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.844
+     },
+     "corto-autext-legal": {
+      "n": 7,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.46
+     },
+     "corto-autext-legal-ia": {
+      "n": 8,
+      "ia": 1,
+      "marcado": 0.5,
+      "prob_media": 0.747
+     },
+     "corto-autext-news": {
+      "n": 15,
+      "ia": 0,
+      "marcado": 0.067,
+      "prob_media": 0.394
+     },
+     "corto-autext-news-ia": {
+      "n": 18,
+      "ia": 1,
+      "marcado": 0.389,
+      "prob_media": 0.741
+     },
+     "corto-autext-reviews": {
+      "n": 6,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.316
+     },
+     "corto-autext-reviews-ia": {
+      "n": 10,
+      "ia": 1,
+      "marcado": 0.4,
+      "prob_media": 0.738
+     },
+     "corto-autext-wiki": {
+      "n": 17,
+      "ia": 0,
+      "marcado": 0.294,
+      "prob_media": 0.629
+     },
+     "corto-autext-wiki-ia": {
+      "n": 9,
+      "ia": 1,
+      "marcado": 0.444,
+      "prob_media": 0.771
+     },
+     "corto-ia-moderna": {
+      "n": 40,
+      "ia": 1,
+      "marcado": 0.975,
+      "prob_media": 0.985
+     },
+     "corto-wikipedia": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.208
+     },
+     "ia-moderna": {
+      "n": 20,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.998
+     },
+     "wikipedia": {
+      "n": 45,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.111
+     }
+    }
+   },
+   "en": {
+    "n_humano": 87,
+    "n_ia": 63,
+    "auc": 0.955,
+    "tpr@fpr1%": 0.683,
+    "tpr@fpr5%": 0.794,
+    "umbral": 0.622,
+    "fpr_umbral": 0.034,
+    "tpr_umbral": 0.746,
+    "auc_por_motor": {
+     "clf_logit": 0.961,
+     "estilo": 0.657
+    },
+    "por_fuente": {
+     "autext-legal": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.249
+     },
+     "autext-legal-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.775
+     },
+     "autext-legal-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.329
+     },
+     "autext-legal-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.429
+     },
+     "autext-legal-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.982
+     },
+     "autext-legal-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.787
+     },
+     "autext-legal-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.326
+     },
+     "autext-news": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.161
+     },
+     "autext-news-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.926
+     },
+     "autext-news-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.662
+     },
+     "autext-news-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.922
+     },
+     "autext-news-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.887
+     },
+     "autext-news-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.195
+     },
+     "autext-news-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.548
+     },
+     "autext-reviews": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.086
+     },
+     "autext-reviews-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.993
+     },
+     "autext-reviews-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.889
+     },
+     "autext-reviews-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.967
+     },
+     "autext-reviews-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.871
+     },
+     "autext-reviews-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.736
+     },
+     "autext-reviews-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.741
+     },
+     "autext-tweets": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.066
+     },
+     "autext-tweets-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.873
+     },
+     "autext-tweets-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.672
+     },
+     "autext-tweets-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.32
+     },
+     "autext-tweets-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.604
+     },
+     "autext-tweets-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.286
+     },
+     "autext-tweets-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.56
+     },
+     "autext-wiki": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.352
+     },
+     "autext-wiki-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.994
+     },
+     "autext-wiki-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.941
+     },
+     "autext-wiki-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.695
+     },
+     "autext-wiki-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.826
+     },
+     "autext-wiki-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.869
+     },
+     "autext-wiki-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.814
+     },
+     "corto-autext-legal": {
+      "n": 4,
+      "ia": 0,
+      "marcado": 0.25,
+      "prob_media": 0.589
+     },
+     "corto-autext-legal-ia": {
+      "n": 5,
+      "ia": 1,
+      "marcado": 0.8,
+      "prob_media": 0.809
+     },
+     "corto-autext-news": {
+      "n": 5,
+      "ia": 0,
+      "marcado": 0.2,
+      "prob_media": 0.437
+     },
+     "corto-autext-news-ia": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.886
+     },
+     "corto-autext-reviews": {
+      "n": 2,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.395
+     },
+     "corto-autext-reviews-ia": {
+      "n": 5,
+      "ia": 1,
+      "marcado": 0.2,
+      "prob_media": 0.471
+     },
+     "corto-autext-wiki": {
+      "n": 4,
+      "ia": 0,
+      "marcado": 0.25,
+      "prob_media": 0.501
+     },
+     "corto-autext-wiki-ia": {
+      "n": 4,
+      "ia": 1,
+      "marcado": 0.5,
+      "prob_media": 0.724
+     },
+     "corto-ia-moderna": {
+      "n": 12,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.978
+     },
+     "corto-wikipedia": {
+      "n": 7,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.15
+     },
+     "ia-moderna": {
+      "n": 6,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.999
+     },
+     "wikipedia": {
+      "n": 20,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.106
+     }
+    }
+   }
+  },
+  "estilo": {
+   "es": {
+    "n_humano": 222,
+    "n_ia": 195,
+    "auc": 0.682,
+    "tpr@fpr1%": 0.118,
+    "tpr@fpr5%": 0.287,
+    "umbral": 0.785,
+    "fpr_umbral": 0.032,
+    "tpr_umbral": 0.221,
+    "auc_por_motor": {
+     "estilo": 0.687,
+     "estilo_lexico": 0.676
+    },
+    "por_fuente": {
+     "autext-legal": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.349
+     },
+     "autext-legal-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.399
+     },
+     "autext-legal-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.393
+     },
+     "autext-legal-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.428
+     },
+     "autext-legal-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.335
+     },
+     "autext-legal-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.307
+     },
+     "autext-legal-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.516
+     },
+     "autext-news": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.388
+     },
+     "autext-news-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.503
+     },
+     "autext-news-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.566
+     },
+     "autext-news-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.587
+     },
+     "autext-news-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.439
+     },
+     "autext-news-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.459
+     },
+     "autext-news-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.685
+     },
+     "autext-reviews": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.366
+     },
+     "autext-reviews-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.663
+     },
+     "autext-reviews-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.389
+     },
+     "autext-reviews-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.51
+     },
+     "autext-reviews-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.385
+     },
+     "autext-reviews-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.54
+     },
+     "autext-reviews-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.866
+     },
+     "autext-tweets": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.045,
+      "prob_media": 0.551
+     },
+     "autext-tweets-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.524
+     },
+     "autext-tweets-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.415
+     },
+     "autext-tweets-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.445
+     },
+     "autext-tweets-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.508
+     },
+     "autext-tweets-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.402
+     },
+     "autext-tweets-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.392
+     },
+     "autext-wiki": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.091,
+      "prob_media": 0.527
+     },
+     "autext-wiki-A": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.664
+     },
+     "autext-wiki-B": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.675
+     },
+     "autext-wiki-C": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.571
+     },
+     "autext-wiki-D": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.505
+     },
+     "autext-wiki-E": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.629
+     },
+     "autext-wiki-F": {
+      "n": 3,
+      "ia": 1,
+      "marcado": 0.333,
+      "prob_media": 0.643
+     },
+     "corto-autext-legal": {
+      "n": 7,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.324
+     },
+     "corto-autext-legal-ia": {
+      "n": 8,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.37
+     },
+     "corto-autext-news": {
+      "n": 15,
+      "ia": 0,
+      "marcado": 0.133,
+      "prob_media": 0.399
+     },
+     "corto-autext-news-ia": {
+      "n": 18,
+      "ia": 1,
+      "marcado": 0.111,
+      "prob_media": 0.483
+     },
+     "corto-autext-reviews": {
+      "n": 6,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.344
+     },
+     "corto-autext-reviews-ia": {
+      "n": 10,
+      "ia": 1,
+      "marcado": 0.2,
+      "prob_media": 0.448
+     },
+     "corto-autext-wiki": {
+      "n": 17,
+      "ia": 0,
+      "marcado": 0.118,
+      "prob_media": 0.527
+     },
+     "corto-autext-wiki-ia": {
+      "n": 9,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.376
+     },
+     "corto-ia-moderna": {
+      "n": 40,
+      "ia": 1,
+      "marcado": 0.475,
+      "prob_media": 0.704
+     },
+     "corto-wikipedia": {
+      "n": 22,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.37
+     },
+     "ia-moderna": {
+      "n": 20,
+      "ia": 1,
+      "marcado": 0.6,
+      "prob_media": 0.817
+     },
+     "wikipedia": {
+      "n": 45,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.382
+     }
+    }
+   },
+   "en": {
+    "n_humano": 87,
+    "n_ia": 63,
+    "auc": 0.613,
+    "tpr@fpr1%": 0.222,
+    "tpr@fpr5%": 0.349,
+    "umbral": 0.757,
+    "fpr_umbral": 0.034,
+    "tpr_umbral": 0.27,
+    "auc_por_motor": {
+     "estilo": 0.657,
+     "estilo_lexico": 0.682
+    },
+    "por_fuente": {
+     "autext-legal": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.389
+     },
+     "autext-legal-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.367
+     },
+     "autext-legal-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.334
+     },
+     "autext-legal-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.34
+     },
+     "autext-legal-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.357
+     },
+     "autext-legal-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.365
+     },
+     "autext-legal-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.48
+     },
+     "autext-news": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.37
+     },
+     "autext-news-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.862
+     },
+     "autext-news-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.602
+     },
+     "autext-news-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.561
+     },
+     "autext-news-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.383
+     },
+     "autext-news-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.36
+     },
+     "autext-news-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.398
+     },
+     "autext-reviews": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.111,
+      "prob_media": 0.428
+     },
+     "autext-reviews-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.822
+     },
+     "autext-reviews-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.379
+     },
+     "autext-reviews-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.357
+     },
+     "autext-reviews-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.612
+     },
+     "autext-reviews-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.376
+     },
+     "autext-reviews-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.699
+     },
+     "autext-tweets": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.399
+     },
+     "autext-tweets-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.716
+     },
+     "autext-tweets-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.701
+     },
+     "autext-tweets-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.488
+     },
+     "autext-tweets-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.38
+     },
+     "autext-tweets-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.334
+     },
+     "autext-tweets-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.699
+     },
+     "autext-wiki": {
+      "n": 9,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.401
+     },
+     "autext-wiki-A": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.349
+     },
+     "autext-wiki-B": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.39
+     },
+     "autext-wiki-C": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.59
+     },
+     "autext-wiki-D": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.364
+     },
+     "autext-wiki-E": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.361
+     },
+     "autext-wiki-F": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 1.0,
+      "prob_media": 0.946
+     },
+     "corto-autext-legal": {
+      "n": 4,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.364
+     },
+     "corto-autext-legal-ia": {
+      "n": 5,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.365
+     },
+     "corto-autext-news": {
+      "n": 5,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.367
+     },
+     "corto-autext-news-ia": {
+      "n": 1,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.334
+     },
+     "corto-autext-reviews": {
+      "n": 2,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.371
+     },
+     "corto-autext-reviews-ia": {
+      "n": 5,
+      "ia": 1,
+      "marcado": 0.0,
+      "prob_media": 0.358
+     },
+     "corto-autext-wiki": {
+      "n": 4,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.411
+     },
+     "corto-autext-wiki-ia": {
+      "n": 4,
+      "ia": 1,
+      "marcado": 0.25,
+      "prob_media": 0.475
+     },
+     "corto-ia-moderna": {
+      "n": 12,
+      "ia": 1,
+      "marcado": 0.667,
+      "prob_media": 0.739
+     },
+     "corto-wikipedia": {
+      "n": 7,
+      "ia": 0,
+      "marcado": 0.0,
+      "prob_media": 0.379
+     },
+     "ia-moderna": {
+      "n": 6,
+      "ia": 1,
+      "marcado": 0.833,
+      "prob_media": 0.887
+     },
+     "wikipedia": {
+      "n": 20,
+      "ia": 0,
+      "marcado": 0.1,
+      "prob_media": 0.463
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,51 @@
+[project]
+name = "slopscope"
+version = "0.1.0"
+description = "Estimador local del % de texto generado por IA (estilo Turnitin) para informes, artículos y tesis en español e inglés."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "torch>=2.5",
+    "transformers>=4.46",
+    "safetensors",
+    "numpy",
+    "pymupdf>=1.24",
+]
+
+# PyTorch según el equipo:
+#   uv sync --extra cpu    → cualquier PC sin GPU NVIDIA (descarga ~200 MB)
+#   uv sync --extra cuda   → PC con GPU NVIDIA (CUDA 12.8)
+#   uv sync                → en macOS usa el PyTorch normal (con aceleración MPS)
+[project.optional-dependencies]
+cpu = ["torch>=2.5"]
+cuda = ["torch>=2.5"]
+
+[project.scripts]
+slopscope = "slopscope.cli:main"
+
+[dependency-groups]
+dev = ["scikit-learn>=1.5", "pytest>=8"]
+
+[tool.uv]
+conflicts = [[{ extra = "cpu" }, { extra = "cuda" }]]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", extra = "cpu", marker = "sys_platform != 'darwin'" },
+    { index = "pytorch-cu128", extra = "cuda", marker = "sys_platform != 'darwin'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[build-system]
+requires = ["uv_build>=0.9,<0.20"]
+build-backend = "uv_build"
